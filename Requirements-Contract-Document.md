@@ -286,17 +286,22 @@ A member can place as many bids as they want, however they will not see anyone e
 ## Technologies  
 
 ASP.NET Core (ASP.NET Core MVC)  
-https://docs.microsoft.com/en-us/aspnet/core/  
-Microsoft SQL Server (For the beta-version that will be developed on Cybera, we will be using sql-server-2012)
-https://www.microsoft.com/en-ca/sql-server/sql-server-2016
-Entity Framework
-https://msdn.microsoft.com/en-us/library/aa937723(v=vs.113).aspx
-LINQ (.NET Language Integrated Query, for advanced queries on database)
-https://msdn.microsoft.com/en-us/library/bb308959.aspx
-Bootstrap
-http://getbootstrap.com/components/
-JQuery
-https://jquery.com/  
+https://docs.microsoft.com/en-us/aspnet/core/   
+ 
+Microsoft SQL Server (For the beta-version that will be developed on Cybera, we will be using sql-server-2012)  
+https://www.microsoft.com/en-ca/sql-server/sql-server-2016  
+
+Entity Framework  
+https://msdn.microsoft.com/en-us/library/aa937723(v=vs.113).aspx  
+
+LINQ (.NET Language Integrated Query, for advanced queries on database)  
+https://msdn.microsoft.com/en-us/library/bb308959.aspx  
+
+Bootstrap  
+http://getbootstrap.com/components/  
+
+JQuery  
+https://jquery.com/   
 
 ## Libraries & Other Resources  
 
@@ -318,11 +323,11 @@ What we like
 
 What we’re trying to improve  
 * Problem: Set asset rental rates.
-** Fix: Allow the renters to offer a rate to bid the asset. Constrained by a fixed amount of rental days.
+..* Fix: Allow the renters to offer a rate to bid the asset. Constrained by a fixed amount of rental days.
 * Problem: Cannot quickly join website, must wait site administrator approval.
-** Fix: Instant limited access to the website. 
+..* Fix: Instant limited access to the website. 
 * Problem: Disabled asset search upon lack of availability.
-** Fix: Renters should still be able to view assets on their future availability and book for the future.  
+..* Fix: Renters should still be able to view assets on their future availability and book for the future.  
 
 https://equipmentshare.com/  
 
@@ -332,28 +337,28 @@ What we like
 * One click purchase proposal.
 What we’re trying to improve
 * Problem: One owner of all assets.
-** Fix: Allow multiple businesses to post assets.
+..* Fix: Allow multiple businesses to post assets.
 * Problem: No verification, able to make a reservation without credible information.
-** Fix: Validate user before confirming rental.
+..* Fix: Validate user before confirming rental.
 * Problem: No return feedback on rental.
-** Fix: Upon validation give instant verification that you have rented the asset.  
+..* Fix: Upon validation give instant verification that you have rented the asset.  
 
 
 # The Team  
 
-Project Manager:  
+**Project Manager:**  
 Meysam Feghhi  
 
-Visual Design and Web Development:  
+**Visual Design and Web Development:**  
 Michael Côté, Vinson Lai, Philip Lam, Victoria Lee, Gaylord Mbuyi  
 
-Project Owner:  
+**Project Owner:**  
 Lori and Tony Pecorilli (Latium Fleet and Asset Management)  
 
-Content Writers:  
+**Content Writers:**  
 Lori and Tony Pecorilli (Latium Fleet and Asset Management)  
 
-Technology Consultant:   
+**Technology Consultant:**   
 Michael Boddy (Latium Fleet and Asset Management)  
 
 
@@ -366,10 +371,10 @@ Upon receiving a copy of the Latium Marketplace website development proposal, re
 
 
 # Statement of Agreement
-## Project  
+**Project**  
 Latium Marketplace website development  
 
-## People  
+**People**  
 CMPUT 401 Team
 
 
