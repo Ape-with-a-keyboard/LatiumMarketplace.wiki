@@ -88,7 +88,7 @@ User Stories: Assets/Requests
 - As a Renter, bids I placed is only visible to the owner of the asset and I
     - Description/Details: Only the owner and I will be able to see the bid I placed.
 
-User stories: [Searching/Browsing/Sorting]
+User stories: Market Place
 - As a Visitor/Member, search listing by keywords/term
     - Description/Details: The listing will display all items containing the keywords/term I enter. If there are no items as such, then the listing will display a message. If I click on the item then I will be redirected to the item page. 
 - As a Visitor/Member, search listing by specific member
