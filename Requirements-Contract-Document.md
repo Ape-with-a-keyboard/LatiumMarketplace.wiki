@@ -83,7 +83,7 @@ The CMPUT 401 Team and Latium Marketplace will have two revision sessions to go 
 
 ## Features  
 
-### Front Page  
+### **Front Page**  
 
 This page is the main entry of the site for any user.
 It contains many widgetized area including:
@@ -114,7 +114,7 @@ The search bar allow users to perform a quick search on the site. Please refer t
 
 This menu contains some links to pages such as About Us, Privacy Policy, Frequently Asked Questions, Help, some asset categories, etc.  
 
-### User Registration  
+### **User Registration**  
 
 This feature will allow site visitors to register using their email address or social media profile to become members of the Marketplace.   
 
@@ -137,7 +137,7 @@ This is done by clicking on the preferred social media link. The social media AP
 
 Possible social media: Facebook, Google Plus, Twitter.  
 
-### Site Login  
+### **Site Login**  
 
 A registered site member can login to the site by entering their email address and password, and clicking on the connection button to gain full access to member privileges (like posting, bidding, etc.).  
 
@@ -145,11 +145,11 @@ The site member can also use the social media medium that they used when they re
 
 If the user uses information according to those present in the database, they will authenticated by the system; otherwise they will receive an error message stating that email/password is incorrect or that there was a problem connecting them through their social network medium. The user always have to option to reinitialize their password or to create an account.  
 
-### Password Re-initialization  
+### **Password Re-initialization**  
 
 If a user that doesn’t remember their password, they have the option to reinitialize it by entering their email address in the form field. If their email address is a recognizable email address in the database, the system sends a password reset link to the user via email. The user can then use this link to get redirected to a page on the site where they are able to change their password. In the case when the above steps fail, the user always has the option to contact the site support.  
 
-### User Profile  
+### **User Profile**  
 
 Each user has their own personal page that shows available information, depending on if the user is a member or non member.  
 
@@ -165,7 +165,7 @@ On a user profile we can find:
 * A link to contact the user *
 * A link to report that user *  
 
-### Asset Detail Page  
+### **Asset Detail Page**  
 
 This page page has two possible views, depending on who’s viewing it.  
 
@@ -193,7 +193,7 @@ On an asset page, we can find:
 
 This page presents the add posted by the owner for the asset and all the details listed prior in the Renter’s View, except they are able to edited. The owner is also able to view all bids made in a table format.  
 
-### All Assets Page  
+### **All Assets Page**  
 
 This page presents all the assets currently available on the site in a table like display.
 Each asset will have:
@@ -211,14 +211,14 @@ Non-members:
 * They will not be able to view the name of the poster, or the profile page. They will need to login or register to view these things. 
 * The area to place a bid will be greyed out.   
 
-### Searching
+### **Searching**
 The search bar will allow you to search by keyword of the item. After an initial broad search, there will be filters that can be added to the search.  
 
 Items will appear based on nearest available date. Items that are being rented out, will appear after items that are available for rent now.   
 
 For ex: if a truck is being rented out till Feb 28, it will appear on the site as rented, and will appear after an item that is available for Feb 4th.   
 
-### Advance Search Page  
+### **Advance Search Page**  
 
 This page allow user to search for assets by keywords with multiple filters.
 Available filters:
@@ -229,7 +229,7 @@ Available filters:
 * Offer (owner)/ Wanting (renter)
 * Review High/low, low/high  
 
-### Adding An Asset  
+### **Adding An Asset**  
 
 This page allows a member add an asset to their account for it be available for other users to rent or buy.
 When adding a new asset, a user need to supply the following information:
@@ -246,7 +246,7 @@ When adding a new asset, a user need to supply the following information:
 * Who to contact if not the poster is not the person to contact
 * Any additional info  
 
-### Contact Form  
+### **Contact Form**  
 
 Under each post, there will be a contact form, for users to send a message to the creator of the poster.  
 
@@ -258,11 +258,11 @@ They can send a fill out the contact form and send a message to the creator of t
 
 The contact form will be greyed out, and they will be asked to sign in or make an account to contact the creator of the post.  
 
-### Message Page  
+### **Message Page**  
 
 This page will have multiple conversations broken up by person. If a member sends a message to another member that conversation will appear in the messaging page. Both members apart of the conversation will be able to view the same content.  
 
-### Bidding  
+### **Bidding**  
 
 Any member can place bids on an asset they want to acquire/rent, or a post they want to rent their asset to. A user must be logged in to make a bid. 
 &lowast; - a required field  
@@ -270,14 +270,124 @@ Any member can place bids on an asset they want to acquire/rent, or a post they 
 When making a bid as a renter, the member must enter:
 * The start date *
 * The end date *
-* The price (per day or total days) they wish to pay *
+* The price (per day or total days) they wish to pay *  
+
 #### Owner
 When making a bid as an owner, the owner must enter:
 * The start date
 * The end date
 * The price ( per day or total days) *  
 
-A member can place as many bids as they want, however they will not see anyone else bids(this is mostly if they feel they entered the wrong price). When a bid is made, it will appear on the asset page along with the member’s name, however this will only be visible to the poster. The poster can then select at any time a bid of their choice, and once the contract is finalized, all other bids disappear, and the post is changed to rented. 
+A member can place as many bids as they want, however they will not see anyone else bids(this is mostly if they feel they entered the wrong price). When a bid is made, it will appear on the asset page along with the member’s name, however this will only be visible to the poster. The poster can then select at any time a bid of their choice, and once the contract is finalized, all other bids disappear, and the post is changed to rented.   
+
+
+# Technical Resources  
+
+## Technologies  
+
+ASP.NET Core (ASP.NET Core MVC)  
+https://docs.microsoft.com/en-us/aspnet/core/  
+Microsoft SQL Server (For the beta-version that will be developed on Cybera, we will be using sql-server-2012)
+https://www.microsoft.com/en-ca/sql-server/sql-server-2016
+Entity Framework
+https://msdn.microsoft.com/en-us/library/aa937723(v=vs.113).aspx
+LINQ (.NET Language Integrated Query, for advanced queries on database)
+https://msdn.microsoft.com/en-us/library/bb308959.aspx
+Bootstrap
+http://getbootstrap.com/components/
+JQuery
+https://jquery.com/  
+
+## Libraries & Other Resources  
+
+Forms Authentication Provider
+https://msdn.microsoft.com/en-us/library/9wff0kyh.aspx
+Secret Manager - Enabling authentication using Facebook, Google, and other external providers
+https://docs.microsoft.com/en-us/aspnet/core/security/authentication/social/#use-secretmanager-to-store-tokens-assigned-by-login-providers
+RESTful API with ASP.NET Core MVC
+https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api
+
+
+# Similar Products  
+
+http://www.anyquip.com/
+What we like
+* Easy access to assets by asset type on home page.
+* Product recommendations on site home page.
+* Ability to sign up for alerts from the website. (Improvement: Specific alerts to target needs)  
+
+What we’re trying to improve  
+* Problem: Set asset rental rates.
+** Fix: Allow the renters to offer a rate to bid the asset. Constrained by a fixed amount of rental days.
+* Problem: Cannot quickly join website, must wait site administrator approval.
+** Fix: Instant limited access to the website. 
+* Problem: Disabled asset search upon lack of availability.
+** Fix: Renters should still be able to view assets on their future availability and book for the future.  
+
+https://equipmentshare.com/  
+
+What we like
+* Visual aid in finding the asset needed.
+* Clear division of the options between renting and buying assets.
+* One click purchase proposal.
+What we’re trying to improve
+* Problem: One owner of all assets.
+** Fix: Allow multiple businesses to post assets.
+* Problem: No verification, able to make a reservation without credible information.
+** Fix: Validate user before confirming rental.
+* Problem: No return feedback on rental.
+** Fix: Upon validation give instant verification that you have rented the asset.  
+
+
+# The Team  
+
+Project Manager:  
+Meysam Feghhi  
+
+Visual Design and Web Development:  
+Michael Côté, Vinson Lai, Philip Lam, Victoria Lee, Gaylord Mbuyi  
+
+Project Owner:  
+Lori and Tony Pecorilli (Latium Fleet and Asset Management)  
+
+Content Writers:  
+Lori and Tony Pecorilli (Latium Fleet and Asset Management)  
+
+Technology Consultant:   
+Michael Boddy (Latium Fleet and Asset Management)  
+
+
+# Next Steps  
+
+Upon receiving a copy of the Latium Marketplace website development proposal, representatives of the CMPUT 401 Team and Latium Fleet and Asset Management will meet in person to discuss and sign the proposal. It is a this point that the project development will begin.
+
+
+# Timeline
+
+
+# Statement of Agreement
+## Project  
+Latium Marketplace website development  
+
+## People  
+CMPUT 401 Team
+
+
+
+
+
+Latium Fleet and Management
+
+
+
+
+
+I have reviewed the proposal and authorize the CMPUT 401 Team to proceed with the development outlined therein.
+
+
+Signed:						Date:
+
+
 
 
 
