@@ -111,6 +111,15 @@ This consists of a Mega Menu where users are able to navigate through different 
 
 The search bar allow users to perform a quick search on the site. Please refer to [Searching](https://github.com/mmcote/LatiumMarketplace/wiki/Requirements-Contract-Document#searching) for more details.  
 
+#### Carousel
+This will display some promotional or feature messages. The messages serve as a prompt for a user to perform certain tasks on the site. This could a special item currently being listed on the Marketplace.
+
+#### A Featured Section
+This section will highlight some featured items on the site.
+
+#### Common Categories Section
+This section will present some of the most searched categories to allow the user a quick direct access to the assets listed under the chosen category. The common category section serves as a visual cue for the user.
+
 #### Footer Menu  
 
 This menu contains some links to pages such as About Us, Privacy Policy, Frequently Asked Questions, Help, some asset categories, etc.  
