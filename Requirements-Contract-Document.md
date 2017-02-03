@@ -155,7 +155,7 @@ Each user has their own personal page that shows available information, dependin
 
 &lowast;  only for members to view  
 
-+  open for anyone to view  
+\+  open for anyone to view  
 
 On a user profile we can find:
 * The name of the user *
@@ -247,7 +247,7 @@ When adding a new asset, a user need to supply the following information:
 
 ### **Contact Form**  
 
-Under each post, there will be a contact form, for users to send a message to the creator of the poster.  
+Under each post there will be a contact form, for users to send a message to the creator of the poster.  
 
 #### Members  
 
@@ -265,7 +265,7 @@ This page will have multiple conversations broken up by person. If a member send
 
 Any member can place bids on an asset they want to acquire/rent, or a post they want to rent their asset to. A user must be logged in to make a bid.   
 
-&lowast; - a required field  
+&lowast;  a required field  
 #### Renter  
 When making a bid as a renter, the member must enter:
 * The start date *
