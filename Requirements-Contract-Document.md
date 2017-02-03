@@ -324,11 +324,11 @@ What we like
 
 What we’re trying to improve  
 * Problem: Set asset rental rates.  
-... Fix: Allow the renters to offer a rate to bid the asset. Constrained by a fixed amount of rental days.
+Fix: Allow the renters to offer a rate to bid the asset. Constrained by a fixed amount of rental days.
 * Problem: Cannot quickly join website, must wait site administrator approval.  
-... Fix: Instant limited access to the website. 
+Fix: Instant limited access to the website. 
 * Problem: Disabled asset search upon lack of availability.  
-... Fix: Renters should still be able to view assets on their future availability and book for the future.  
+Fix: Renters should still be able to view assets on their future availability and book for the future.  
 
 
 https://equipmentshare.com/  
@@ -337,14 +337,15 @@ https://equipmentshare.com/
 What we like
 * Visual aid in finding the asset needed.
 * Clear division of the options between renting and buying assets.
-* One click purchase proposal.
+* One click purchase proposal. 
+
 What we’re trying to improve
 * Problem: One owner of all assets.  
-... Fix: Allow multiple businesses to post assets.
+Fix: Allow multiple businesses to post assets.
 * Problem: No verification, able to make a reservation without credible information.  
-... Fix: Validate user before confirming rental.
+Fix: Validate user before confirming rental.
 * Problem: No return feedback on rental.  
-... Fix: Upon validation give instant verification that you have rented the asset.  
+Fix: Upon validation give instant verification that you have rented the asset.  
 
 
 # The Team  
