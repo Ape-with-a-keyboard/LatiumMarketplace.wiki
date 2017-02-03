@@ -108,7 +108,7 @@ This consists of a Mega Menu where users are able to navigate through different 
 
 #### Search Bar  
 
-The search bar allow users to perform a quick search on the site. Please refer to Searching for more details.  
+The search bar allow users to perform a quick search on the site. Please refer to [Searching](https://github.com/mmcote/LatiumMarketplace/wiki/Requirements-Contract-Document#searching) for more details.  
 
 #### Footer Menu  
 
@@ -201,7 +201,7 @@ Each asset will have:
 * Brief description
 * The rental or selling price (A price will not be displayed if the owner is renting. Only if the owner is selling, or a renter is look in a price point)
 * The location
-* A contact form, Please refer to Contact form   
+* A contact form, Please refer to [Contact Form](https://github.com/mmcote/LatiumMarketplace/wiki/Requirements-Contract-Document#contact-form)   
 
 Members:
 * They will be able to view the name of the poster and the name will be clickable and will redirect the user to the members profile page.
