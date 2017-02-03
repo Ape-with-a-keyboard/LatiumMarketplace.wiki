@@ -103,7 +103,7 @@ This consists of a Mega Menu where users are able to navigate through different 
 * Sign-in (For non-logged in user)
 * Account Settings
 * My Listings
-* By Bids
+* My Bids
 * My Messages  
 
 #### Search Bar  
