@@ -120,11 +120,11 @@ This feature will allow site visitors to register using their email address or s
 
 #### Usual Registration
 This is done using a form where the user supplies the following informations:
-* Firstname;
-* Lastname;
-* Unique email address (with check);
+* Firstname
+* Lastname
+* Unique email address (with check)
 * Email address confirmation (must be the same as the email previously entered);
-* Password (with check);
+* Password (with check)
 * Password confirmation (must be the same as password previously entered);
 * A button launching registration.  
 
@@ -153,14 +153,14 @@ If a user that doesn’t remember their password, they have the option to reinit
 
 Each user has their own personal page that shows available information, depending on if the user is a member or non member.  
 
-&lowast; - only for members to view  
+&lowast;  only for members to view  
 
-&lowast; +- open for anyone to view  
++  open for anyone to view  
 
 On a user profile we can find:
-* The name of the user; *
-* Description about the user; *
-* Assets currently being listed by the user; *
+* The name of the user *
+* Description about the user *
+* Assets currently being listed by the user *
 * Reviews +
 * A link to contact the user *
 * A link to report that user *  
@@ -173,17 +173,17 @@ This page page has two possible views, depending on who’s viewing it.
 
 Each asset entered by a user has a page containing information related to it. This page will have two functions, allow the user to view the details of the asset and allow the renter to interact with the owner. In terms of interaction the renter should be able to message the owner or propose a bid to the owner. A bid will have the purpose cost for obtaining an asset, and what additional conditions must be met for that cost. For example on this page a possible renter would be able to offer a dollar amount for an asset, that he needs an operator for the asset, and a specific attachment. Hence the dollar amount proposed is only bid on the terms that all conditions are met.  
 
-On an asset page, we can find:
-* The title of the asset;
-* The asset description;
-* Categories of the asset;
-* Make of the asset;
-* Tags of the asset;
-* Pictures of the asset;
-* The asset features/additions;
-* The asset accessories;
-* Rental time;
-* Location of the asset;
+On an asset page we can find:
+* The title of the asset
+* The asset description
+* Categories of the asset
+* Make of the asset
+* Tags of the asset
+* Pictures of the asset
+* The asset features/additions
+* The asset accessories
+* Rental time
+* Location of the asset
 * Previous rating of the asset 
 * Bid submission
 * Message Owner
@@ -197,9 +197,9 @@ This page presents the add posted by the owner for the asset and all the details
 
 This page presents all the assets currently available on the site in a table like display.
 Each asset will have:
-* A clickable title that leads to the detailed asset page;
-* Brief description;
-* The rental or selling price; (A price will not be displayed if the owner is renting. Only if the owner is selling, or a renter is look in a price point)
+* A clickable title that leads to the detailed asset page
+* Brief description
+* The rental or selling price (A price will not be displayed if the owner is renting. Only if the owner is selling, or a renter is look in a price point)
 * The location
 * A contact form, Please refer to Contact form   
 
@@ -214,9 +214,8 @@ Non-members:
 ### **Searching**
 The search bar will allow you to search by keyword of the item. After an initial broad search, there will be filters that can be added to the search.  
 
-Items will appear based on nearest available date. Items that are being rented out, will appear after items that are available for rent now.   
-
-For ex: if a truck is being rented out till Feb 28, it will appear on the site as rented, and will appear after an item that is available for Feb 4th.   
+Items will appear based on nearest available date. Items that are being rented out, will appear after items that are available for rent now.  
+* For ex: if a truck is being rented out till Feb 28, it will appear on the site as rented, and will appear after an item that is available for Feb 4th.   
 
 ### **Advance Search Page**  
 
@@ -264,7 +263,8 @@ This page will have multiple conversations broken up by person. If a member send
 
 ### **Bidding**  
 
-Any member can place bids on an asset they want to acquire/rent, or a post they want to rent their asset to. A user must be logged in to make a bid. 
+Any member can place bids on an asset they want to acquire/rent, or a post they want to rent their asset to. A user must be logged in to make a bid.   
+
 &lowast; - a required field  
 #### Renter  
 When making a bid as a renter, the member must enter:
@@ -306,16 +306,17 @@ https://jquery.com/
 ## Libraries & Other Resources  
 
 Forms Authentication Provider
-https://msdn.microsoft.com/en-us/library/9wff0kyh.aspx
+https://msdn.microsoft.com/en-us/library/9wff0kyh.aspx  
 Secret Manager - Enabling authentication using Facebook, Google, and other external providers
-https://docs.microsoft.com/en-us/aspnet/core/security/authentication/social/#use-secretmanager-to-store-tokens-assigned-by-login-providers
+https://docs.microsoft.com/en-us/aspnet/core/security/authentication/social/#use-secretmanager-to-store-tokens-assigned-by-login-providers    
 RESTful API with ASP.NET Core MVC
-https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api
+https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api  
 
 
 # Similar Products  
 
-http://www.anyquip.com/
+http://www.anyquip.com/  
+
 What we like
 * Easy access to assets by asset type on home page.
 * Product recommendations on site home page.
@@ -329,7 +330,9 @@ What we’re trying to improve
 * Problem: Disabled asset search upon lack of availability.
 ..* Fix: Renters should still be able to view assets on their future availability and book for the future.  
 
+
 https://equipmentshare.com/  
+
 
 What we like
 * Visual aid in finding the asset needed.
@@ -375,22 +378,24 @@ Upon receiving a copy of the Latium Marketplace website development proposal, re
 Latium Marketplace website development  
 
 **People**  
-CMPUT 401 Team
+CMPUT 401 Team  
 
 
 
 
 
-Latium Fleet and Management
+Latium Fleet and Management  
 
 
 
 
 
-I have reviewed the proposal and authorize the CMPUT 401 Team to proceed with the development outlined therein.
+I have reviewed the proposal and authorize the CMPUT 401 Team to proceed with the development outlined therein.  
 
 
-Signed:						Date:
+Signed:			
+			
+Date:
 
 
 
