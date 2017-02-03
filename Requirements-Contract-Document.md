@@ -397,7 +397,7 @@ The project will be delivered in accordance to the CMPUT 401 sprint rubriques. T
 * Admin: Anyone who is given full access to the web application
 Objects:
 * Assets: Anything belonging to an owner
-* Requests: Asset acquisition
+* Requests: Asset that are set as wanting
 * Item: An Asset or a request
 * Bid: An offer for a given asset, provided some conditions
 
