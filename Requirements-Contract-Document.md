@@ -323,12 +323,12 @@ What we like
 * Ability to sign up for alerts from the website. (Improvement: Specific alerts to target needs)  
 
 What we’re trying to improve  
-* Problem: Set asset rental rates.
-..* Fix: Allow the renters to offer a rate to bid the asset. Constrained by a fixed amount of rental days.
-* Problem: Cannot quickly join website, must wait site administrator approval.
-..* Fix: Instant limited access to the website. 
-* Problem: Disabled asset search upon lack of availability.
-..* Fix: Renters should still be able to view assets on their future availability and book for the future.  
+* Problem: Set asset rental rates.  
+... Fix: Allow the renters to offer a rate to bid the asset. Constrained by a fixed amount of rental days.
+* Problem: Cannot quickly join website, must wait site administrator approval.  
+... Fix: Instant limited access to the website. 
+* Problem: Disabled asset search upon lack of availability.  
+... Fix: Renters should still be able to view assets on their future availability and book for the future.  
 
 
 https://equipmentshare.com/  
@@ -339,12 +339,12 @@ What we like
 * Clear division of the options between renting and buying assets.
 * One click purchase proposal.
 What we’re trying to improve
-* Problem: One owner of all assets.
-..* Fix: Allow multiple businesses to post assets.
-* Problem: No verification, able to make a reservation without credible information.
-..* Fix: Validate user before confirming rental.
-* Problem: No return feedback on rental.
-..* Fix: Upon validation give instant verification that you have rented the asset.  
+* Problem: One owner of all assets.  
+... Fix: Allow multiple businesses to post assets.
+* Problem: No verification, able to make a reservation without credible information.  
+... Fix: Validate user before confirming rental.
+* Problem: No return feedback on rental.  
+... Fix: Upon validation give instant verification that you have rented the asset.  
 
 
 # The Team  
@@ -379,17 +379,18 @@ Latium Marketplace website development
 
 **People**  
 CMPUT 401 Team  
-
-
-
-
-
-Latium Fleet and Management  
-
-
-
-
-
+  
+  
+    
+  
+  
+Latium Fleet and Management    
+  
+  
+  
+   
+  
+  
 I have reviewed the proposal and authorize the CMPUT 401 Team to proceed with the development outlined therein.  
 
 
