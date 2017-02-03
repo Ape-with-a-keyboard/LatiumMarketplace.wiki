@@ -149,7 +149,7 @@ If the user uses information according to those present in the database, they wi
 
 If a user that doesn’t remember their password, they have the option to reinitialize it by entering their email address in the form field. If their email address is a recognizable email address in the database, the system sends a password reset link to the user via email. The user can then use this link to get redirected to a page on the site where they are able to change their password. In the case when the above steps fail, the user always has the option to contact the site support.  
 
-## User Profile  
+### User Profile  
 
 Each user has their own personal page that shows available information, depending on if the user is a member or non member.  
 
@@ -165,11 +165,11 @@ On a user profile we can find:
 * A link to contact the user *
 * A link to report that user *  
 
-## Asset Detail Page  
+### Asset Detail Page  
 
 This page page has two possible views, depending on who’s viewing it.  
 
-### Renter’s View  
+#### Renter’s View  
 
 Each asset entered by a user has a page containing information related to it. This page will have two functions, allow the user to view the details of the asset and allow the renter to interact with the owner. In terms of interaction the renter should be able to message the owner or propose a bid to the owner. A bid will have the purpose cost for obtaining an asset, and what additional conditions must be met for that cost. For example on this page a possible renter would be able to offer a dollar amount for an asset, that he needs an operator for the asset, and a specific attachment. Hence the dollar amount proposed is only bid on the terms that all conditions are met.  
 
@@ -189,11 +189,11 @@ On an asset page, we can find:
 * Message Owner
 * Price (only if a renter added a suggested price they desire to pay)  
 
-### Owner’s View  
+#### Owner’s View  
 
 This page presents the add posted by the owner for the asset and all the details listed prior in the Renter’s View, except they are able to edited. The owner is also able to view all bids made in a table format.  
 
-## All Assets Page  
+### All Assets Page  
 
 This page presents all the assets currently available on the site in a table like display.
 Each asset will have:
@@ -211,56 +211,72 @@ Non-members:
 * They will not be able to view the name of the poster, or the profile page. They will need to login or register to view these things. 
 * The area to place a bid will be greyed out.   
 
-## Searching
-The search bar will allow you to search by keyword of the item. After an initial broad search, there will be filters that can be added to the search.
-Items will appear based on nearest available date. Items that are being rented out, will appear after items that are available for rent now. 
-For ex: if a truck is being rented out till Feb 28, it will appear on the site as rented, and will appear after an item that is available for Feb 4th. 
-Advance Search Page
+### Searching
+The search bar will allow you to search by keyword of the item. After an initial broad search, there will be filters that can be added to the search.  
+
+Items will appear based on nearest available date. Items that are being rented out, will appear after items that are available for rent now.   
+
+For ex: if a truck is being rented out till Feb 28, it will appear on the site as rented, and will appear after an item that is available for Feb 4th.   
+
+### Advance Search Page  
+
 This page allow user to search for assets by keywords with multiple filters.
 Available filters:
-Location
-Category
-Distance/Radius
-Date availability
-Offer (owner)/ Wanting (renter)
-Review High/low, low/high
-Adding An Asset
+* Location
+* Category
+* Distance/Radius
+* Date availability
+* Offer (owner)/ Wanting (renter)
+* Review High/low, low/high  
+
+### Adding An Asset  
+
 This page allows a member add an asset to their account for it be available for other users to rent or buy.
 When adding a new asset, a user need to supply the following information:
-Title
-Description
-Categories and/or subcategories by selecting items from a select menu
-Make
-Keyword or tags to improve the searchability of the asset
-Pictures
-Features
-Accessories
-Rental time and price if for rent
-Selling price if for sale
-Location
-Who to contact if not the poster is not the person to contact
-Any additional info
-Contact Form
-Under each post, there will be a contact form, for users to send a message to the creator of the poster.
-Members
-They can send a fill out the contact form and send a message to the creator of the post. Once they send the message. A conversation board will appear on both ends, with the respective members being the only two who can view the message/conversation. 
-Non members
-The contact form will be greyed out, and they will be asked to sign in or make an account to contact the creator of the post.
-Message Page
-This page will have multiple conversations broken up by person. If a member sends a message to another member that conversation will appear in the messaging page. Both members apart of the conversation will be able to view the same content.
-Bidding
+* Title
+* Description
+* Categories and/or subcategories by selecting items from a select menu
+* Keyword or tags to improve the searchability of the asset
+* Pictures
+* Features
+* Accessories
+* Rental time and price if for rent
+* Selling price if for sale
+* Location  
+* Who to contact if not the poster is not the person to contact
+* Any additional info  
+
+### Contact Form  
+
+Under each post, there will be a contact form, for users to send a message to the creator of the poster.  
+
+#### Members  
+
+They can send a fill out the contact form and send a message to the creator of the post. Once they send the message. A conversation board will appear on both ends, with the respective members being the only two who can view the message/conversation.   
+
+#### Non members  
+
+The contact form will be greyed out, and they will be asked to sign in or make an account to contact the creator of the post.  
+
+### Message Page  
+
+This page will have multiple conversations broken up by person. If a member sends a message to another member that conversation will appear in the messaging page. Both members apart of the conversation will be able to view the same content.  
+
+### Bidding  
+
 Any member can place bids on an asset they want to acquire/rent, or a post they want to rent their asset to. A user must be logged in to make a bid. 
-* - a required field
-Renter
+&lowast; - a required field  
+#### Renter  
 When making a bid as a renter, the member must enter:
-The start date *
-The end date *
-The price (per day or total days) they wish to pay *
-Owner
+* The start date *
+* The end date *
+* The price (per day or total days) they wish to pay *
+#### Owner
 When making a bid as an owner, the owner must enter:
-The start date
-The end date
-The price ( per day or total days) *
+* The start date
+* The end date
+* The price ( per day or total days) *  
+
 A member can place as many bids as they want, however they will not see anyone else bids(this is mostly if they feel they entered the wrong price). When a bid is made, it will appear on the asset page along with the member’s name, however this will only be visible to the poster. The poster can then select at any time a bid of their choice, and once the contract is finalized, all other bids disappear, and the post is changed to rented. 
 
 
