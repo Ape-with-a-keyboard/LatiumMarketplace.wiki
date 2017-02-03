@@ -62,5 +62,5 @@ The Forms Authentication Provider will provide authentication to our application
 The Secret Manager allows us to gain information on users accessing our application through social networks by saving the social media tokens. Thus providing another interface for authentication to the application.  
 
 **Entity Framework Infrastructure:**  
-**Entity Framework**
+**Entity Framework**  
 Entity Framework (EF) is an object-relational mapper that will communicate back to our SQL server.  
