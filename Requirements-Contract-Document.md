@@ -35,4 +35,36 @@ This marketplace will be an hybrid of AirBnB where members are able to list thei
 The CMPUT 401 Team proposes to build and develop a website that will allow Latium Fleet and Asset Management to achieve their goal. We will create a specialized website that is modern, sleek, well organized, and easy to use.
 Our main main focus is on providing a platform that is accessible and engaging to your audience, while conveying the professionalism and credibility of your company. At the completion of this project Latium Fleet and Asset Management will have a strong online platform which will allow them to keep establishing themselves as a leader and innovator in fleet and asset management.  
 
+
+# Objectives  
+
+We will create a website that will:
+* Be modern and professional, easy to use, and meet the needs of Latium Marketplace and its site visitors.
+* Be standard compliant (W3C) and cross-browser compatible with all modern browsers.
+* Be responsive (nicely displayed on multiple devices ranging from mobile devices like smart phones and tablets to large LCD television screens at various screen resolutions such as 800x600, 1024x768, etc.).
+* Be optimized for search engines like Google, MSN, Yahoo!, which will allow potential visitors to find Latium Market Place using different keywords or phrases.
+* Be programmed in a way to enable the staff at Latium Marketplace to add and edit content and information.
+* Have information about Latium Marketplace.
+* Allow a user to create and manage their own account.
+* Allow a user to manage their preferences, history, messages on their account.
+* Allow a user (owner) to list their assets for rent or sale.
+* Allow a user (renter) to place bids on assets as well rent and/or buy.
+* Allow a user to decline bids.
+* Allow users to send and respond to private messages and inquiries.
+* Allow users to search through the Marketplace for items of interest.  
+
+# Assumptions  
+
+The following is a list of assumptions on which the timeline is based. If any of these assumptions are not met, incorrect, or need to be changed, the timeline may need to changed.
+* Latium will be responsible for hosting the website.
+* Latium will provide the CMPUT 401 Team access to the server hosting to test the website.
+* The CMPUT 401 Team is responsible for developing the Latium Marketplace website.
+* Latium will provide the logo and the color scheme for the visual design of the site.
+* Latium will be responsible for writing the full content of the website and providing it to the CMPUT 401 Team to add to the site as indicated in the timeline.
+* Latium will provide high quality photographs to be included in the visual design of the site.
+* Latium is responsible for finalizing a purchase, starting at the point after selecting the winning bid.  
+
+# Solutions  
+
+
 
