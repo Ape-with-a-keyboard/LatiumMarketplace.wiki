@@ -1,1 +1,0 @@
-[[https://cloud.githubusercontent.com/assets/16567553/22600206/c2a0d274-e9f6-11e6-9699-9339206cea5d.png]]
