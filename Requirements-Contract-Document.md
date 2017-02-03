@@ -1,7 +1,7 @@
 # The Latium Marketplace website development proposal
 
 
-Proposal prepared for: Lori Pecorilli, PresidentLatium Fleet and Management
+Proposal prepared for: Lori Pecorilli, PresidentLatium Fleet and Asset Management
 
 Proposal prepared by: The CMPUT 401 Team
 
@@ -15,20 +15,20 @@ This document provides an overview of the proposed project scope, requirements, 
 
 # Confidentiality Agreement  
 
-This document is intended for the use of the individual or entity to which it is addressed and contains information that is privileged, confidential and exempt from disclosure.
-If the reader of this document is not the intended recipient or an employee or agent responsible for delivering the document to the intended recipient, or has received the document by error, please notify The CMPUT 401 Team by email at feghhi@ualberta.ca as soon as possible.  
+This document is intended for the use of the individual or entity to which it is addressed and contains information that is privileged, confidential and exempt from disclosure.  
+If the reader of this document is not the intended recipient or an employee or agent responsible for delivering the document to the intended recipient, or has received the document by error, please notify the CMPUT 401 Team by email at feghhi@ualberta.ca.  
 
 
 # Overview  
 
-Latium Fleet and Asset Management is an Edmonton based company that prides itself in providing exceptional complete fleet management to customers across Canada and the United States.
-The success of Latium Fleet and Asset Management lies on its team of dedicated, caring and experienced employees who work hard to achieve great results for their clients, who are treated like family, and a vast array of services at very competitive price.  
+Latium Fleet and Asset Management is an Edmonton based company that prides itself in providing exceptional complete fleet management to customers across Canada and the United States.  
+The success of Latium Fleet and Asset Management lies on its team of dedicated, caring and experienced employees who work hard to achieve great results for their clients. Clients who are treated like family and are provided a vast array of services at very competitive price.  
 
 Latium Fleet and Asset Management solutions includes fleet consulting and auditing, fleet acquisition and disposal, vehicle and equipment rentals, outfitting, GPS active monitoring, technology, equipment maintenance, 24-Hour emergency assistance, fleet cards and monitoring, auto body repair, and detailing.  
 
-After doing some market assessment and the drive to help large equipment owners that were hit by the latest world’s economic downturn, Latium Fleet and Asset Management realized the need to develop an online marketplace connecting assets’ owners and people looking for equipments for rent or sale. Thus allowing asset owners to make money on their idle equipments, and potential buyers and renters to find items at very affordable price.  
+Latium Fleet and Asset Management realized the need to develop an online marketplace connecting assets’ owners and people looking for equipment for rent or sale. Latium Fleet and Asset Management’s main motivation was driven by the desire to help large equipment owners faced with the realities of a recent economic downturn find new markets for their equipment.  Thereby ensuring asset owners are able to make money on their idle equipment, and potential buyers and renters are able to find items at affordable prices.  
 
-Latium Fleet and Asset Management would like to offer a marketplace that is unique and specialized in assets like tractors, trailers, trucks, and more.  
+Latium Fleet and Asset Management would like to offer a marketplace that is unique and specialized in equipment assets like tractors, trailers, trucks, and more.  
 
 This marketplace will be an hybrid of AirBnB where members are able to list their houses for short term rental; eBay where members can place bids on a particular item that they interested in; Anyquip and Equipmentshare that are dedicated to equipments equipment rental and selling.  
 
@@ -63,14 +63,15 @@ The following is a list of assumptions on which the timeline is based. If any of
 * Latium will provide the logo and the color scheme for the visual design of the site.
 * Latium will be responsible for writing the full content of the website and providing it to the CMPUT 401 Team to add to the site as indicated in the timeline.
 * Latium will provide high quality photographs to be included in the visual design of the site.
-* Latium is responsible for finalizing a purchase, starting at the point after selecting the winning bid.  
+* Latium is responsible for finalizing a purchase, starting at the point after selecting the winning bid. 
+* To allow the project to be completed and delivered on time, the proposal will need to be approved as quickly as possible. 
 
 
 # Solutions  
 
 ## Site-mapping  
 
-The site map is a representation of the architecture of your web site. The CMPUT 401 Team will use a sitemap as a planning tool for the entire web site, mapping out what sections you need, what content should be included, menu structure, and navigation.  
+The site map is a visual representation of the architecture of your web site. The CMPUT 401 Team will use a sitemap as a planning tool for the entire web site, mapping out what sections you need, what content should be included, menu structure, and navigation.  
 
 ## Wire-framing  
 
@@ -133,17 +134,17 @@ If registration fails, the user will have to modify information on the form foll
 If registration is successful, the user will be presented with a success message telling them to check their email inbox for a registration confirmation link. Once the user clicks on the confirmation link, they will be redirected to the site. Their registration is now confirmed and complete.  
 
 #### Social media registration
-This is done by clicking on the preferred social media link. The social media API then takes care of registering the user. This form of registration doesn’t require the user to confirm their email address before they can start using the site. However a welcome message is still sent to the new user email address.  
+This is done by clicking on the preferred social media link. The social media API manages and validates the registration of the user. This form of registration doesn’t require the user to confirm their email address before they can start using the site. However a welcome message is still sent to the new user email address.  
 
-Possible social media: Facebook, Google Plus, Twitter.  
+Possible social media options: Facebook, Google Plus, Twitter.  
 
 ### **Site Login**  
 
-A registered site member can login to the site by entering their email address and password, and clicking on the connection button to gain full access to member privileges (like posting, bidding, etc.).  
+A registered site member can login to the site by entering their email address and password. By clicking on the connection button they gain full access to member privileges (like posting, bidding, etc.).  
 
-The site member can also use the social media medium that they used when they registered to the site to gain full access to their account.  
+The site member can also use the social media medium that they used when registering to the site to gain full access to their account.  
 
-If the user uses information according to those present in the database, they will authenticated by the system; otherwise they will receive an error message stating that email/password is incorrect or that there was a problem connecting them through their social network medium. The user always have to option to reinitialize their password or to create an account.  
+If the user uses information present in the database, they will authenticated by the system; otherwise they will receive an error message stating that email/password is incorrect or that there was a problem connecting them through their social network medium. The user always has to option to reinitialize their password or to create an account.  
 
 ### **Password Re-initialization**  
 
@@ -167,11 +168,11 @@ On a user profile we can find:
 
 ### **Asset Detail Page**  
 
-This page page has two possible views, depending on who’s viewing it.  
+This page has two possible views, depending on who’s viewing it.  
 
 #### Renter’s View  
 
-Each asset entered by a user has a page containing information related to it. This page will have two functions, allow the user to view the details of the asset and allow the renter to interact with the owner. In terms of interaction the renter should be able to message the owner or propose a bid to the owner. A bid will have the purpose cost for obtaining an asset, and what additional conditions must be met for that cost. For example on this page a possible renter would be able to offer a dollar amount for an asset, that he needs an operator for the asset, and a specific attachment. Hence the dollar amount proposed is only bid on the terms that all conditions are met.  
+Each asset entered by a user has a page information related to it. This page will have two functions, allow the user to view the details of the asset and allow the renter to interact with the owner. 
 
 On an asset page we can find:
 * The title of the asset
@@ -186,12 +187,12 @@ On an asset page we can find:
 * Location of the asset
 * Previous rating of the asset 
 * Bid submission
-* Message Owner
+* Message box to communicate with owner
 * Price (only if a renter added a suggested price they desire to pay)  
 
 #### Owner’s View  
 
-This page presents the add posted by the owner for the asset and all the details listed prior in the Renter’s View, except they are able to edited. The owner is also able to view all bids made in a table format.  
+This page presents the ad posted by the owner for the asset and all the details listed prior in the Renter’s View, except they are able to edited. The owner is also able to view all bids made in a table format.  
 
 ### **All Assets Page**  
 
@@ -207,8 +208,8 @@ Members:
 * They will be able to view the name of the poster and the name will be clickable and will redirect the user to the members profile page.
 * An area to place their bid  
 
-Non-members:
-* They will not be able to view the name of the poster, or the profile page. They will need to login or register to view these things. 
+Visitor:
+* They will not be able to view the name of the poster, or the profile page. They will need to login or register to view these details. 
 * The area to place a bid will be greyed out.   
 
 ### **Searching**
@@ -230,7 +231,7 @@ Available filters:
 
 ### **Adding An Asset**  
 
-This page allows a member add an asset to their account for it be available for other users to rent or buy.
+This page allows a member to add an asset to their account for it to be available for other users to rent or buy.
 When adding a new asset, a user need to supply the following information:
 * Title
 * Description
@@ -251,7 +252,7 @@ Under each post there will be a contact form, for users to send a message to the
 
 #### Members  
 
-They can send a fill out the contact form and send a message to the creator of the post. Once they send the message. A conversation board will appear on both ends, with the respective members being the only two who can view the message/conversation.   
+They can fill out the contact form and send a message to the creator of the post. Once they send the message, a conversation board will appear with the respective members being the only two who can view the message/conversation.   
 
 #### Non members  
 
@@ -259,11 +260,11 @@ The contact form will be greyed out, and they will be asked to sign in or make a
 
 ### **Message Page**  
 
-This page will have multiple conversations broken up by person. If a member sends a message to another member that conversation will appear in the messaging page. Both members apart of the conversation will be able to view the same content.  
+This page will have multiple conversations broken up by person. If a member sends a message to another member that conversation will appear in the messaging page. Only members part of the conversation will be able to view the same content.  
 
 ### **Bidding**  
 
-Any member can place bids on an asset they want to acquire/rent, or a post they want to rent their asset to. A user must be logged in to make a bid.   
+Any member can place bids on an asset they want to acquire/rent. A user must be logged in to make a bid.   
 
 &lowast;  a required field  
 #### Renter  
@@ -286,10 +287,13 @@ A member can place as many bids as they want, however they will not see anyone e
 ## Technologies  
 
 ASP.NET Core (ASP.NET Core MVC)  
-https://docs.microsoft.com/en-us/aspnet/core/   
+https://docs.microsoft.com/en-us/aspnet/core/    
+ASP.NET Core was choosen as it is an open-sourced version of the popular ASP.NET on the .NET Framework that is also able to be utilized cross platform. Running on either the .Net Core or .Net Framework, this will give us more flexibility in utilizing tools for the web application.  
+ 
  
 Microsoft SQL Server (For the beta-version that will be developed on Cybera, we will be using sql-server-2012)  
 https://www.microsoft.com/en-ca/sql-server/sql-server-2016  
+Chosen as this is the current database Latium is using on their production server.  
 
 Entity Framework  
 https://msdn.microsoft.com/en-us/library/aa937723(v=vs.113).aspx  
@@ -325,7 +329,7 @@ What we like
 What we’re trying to improve  
 * Problem: Set asset rental rates.  
 Fix: Allow the renters to offer a rate to bid the asset. Constrained by a fixed amount of rental days.
-* Problem: Cannot quickly join website, must wait site administrator approval.  
+* Problem: Cannot quickly join website, must wait for site administrator approval.  
 Fix: Instant limited access to the website. 
 * Problem: Disabled asset search upon lack of availability.  
 Fix: Renters should still be able to view assets on their future availability and book for the future.  
@@ -371,9 +375,32 @@ Michael Boddy (Latium Fleet and Asset Management)
 Upon receiving a copy of the Latium Marketplace website development proposal, representatives of the CMPUT 401 Team and Latium Fleet and Asset Management will meet in person to discuss and sign the proposal. It is a this point that the project development will begin.
 
 
-# Timeline
+# Timeline  
+The project will be delivered in accordance to the CMPUT 401 sprint rubriques. The approval of meeting these checkpoints will be monitored and judged by the teaching staff of CMPUT 401, Eleni Stroulia and Meysam Feghhi.     
 
-
+|Sprint # |Projected Goal |Due Date |
+|:--------:|--------------|-------|
+|Sprint 1 |Requirements Contract & Management Plan|February 2, 2017|  
+|Sprint 2 |Updated Requirements Analysis, Documentation, and Software Architecture|February 17, 2017|  
+|Sprint 3 |Progress Demonstration|March 10, 2017|  
+|Sprint 4 |Minimum Viable Product|March 24, 2017|  
+|Sprint 5 |Completed Product|April 7, 2017|  
+|N\A |Final Demonstration|April 10, 2017 |     
+ 
+
+# Glossary  
+
+* Visitor: Anyone who is not a member of the site
+* Member: Anyone who has successfully completed the registration process
+* Owner: Anyone who is a member and an owner of assets
+* Renter: Anyone who is a member and looking for assets
+* Admin: Anyone who is given full access to the web application
+Objects:
+* Assets: Anything belonging to an owner
+* Requests: Asset acquisition
+* Item: An Asset or a request
+* Bid: An offer for a given asset, provided some conditions
+
 # Statement of Agreement
 **Project**  
 Latium Marketplace website development  
@@ -385,7 +412,7 @@ CMPUT 401 Team
     
   
   
-Latium Fleet and Management    
+Latium Fleet and Asset Management    
   
   
   
