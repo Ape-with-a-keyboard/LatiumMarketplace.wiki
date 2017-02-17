@@ -1,7 +1,7 @@
-![](https://i.imgsafe.org/5f807dab60.png)  
+![](https://github.com/mmcote/LatiumMarketplace/blob/master/docs/Design/Component-diagram/componentDiagram.png)  
 
 To view larger click 
-[here](https://i.imgsafe.org/5f807dab60.png)
+[here](https://github.com/mmcote/LatiumMarketplace/blob/master/docs/Design/Component-diagram/componentDiagram.png)
 
 **Component Diagram Description Latium Website:**  
 To the left are the view components that will interact with the glue logic components (Middle) that are made up of controllers/interfaces to communicate with the server components to the right.  
