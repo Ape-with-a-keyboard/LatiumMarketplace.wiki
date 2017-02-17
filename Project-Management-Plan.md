@@ -1,1 +1,1 @@
-![latium_market_place](https://cloud.githubusercontent.com/assets/16567553/22910902/60fbbdfa-f21a-11e6-9556-1f2b9a1014bd.jpg)
+![latium_market_place](https://cloud.githubusercontent.com/assets/16567553/23056235/abcae5e2-f4a7-11e6-8c6c-b974f9ede4fb.jpg)
