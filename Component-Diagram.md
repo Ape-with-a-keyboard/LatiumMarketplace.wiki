@@ -64,3 +64,10 @@ The Secret Manager allows us to gain information on users accessing our applicat
 **Entity Framework Infrastructure:**  
 **Entity Framework**  
 Entity Framework (EF) is an object-relational mapper that will communicate back to our SQL server.  
+
+**Social Media Providers:**
+All social media providers are used to authenticate a user without having to provide a password and rather sign in using the social media provider allowing quick access.
+  
+**MailKit**
+Used to send confirmation emails to the newly registered users to validate their accounts.
+  
