@@ -12,3 +12,20 @@ The provided project management plan is incomplete. What we expect for project m
 - UI Design [20/20]
 - Project Management [5/20]
   - The team has a story board for only sprint 2 which has too many stories and does not seem likely to be completed. They are missing plans for sprint 3, 4, and 5.
+
+### Sprint 2 [95/100] 
+
+- Requirement [20/20  + 6.25/6.25]
+  - The set of requirements was not changed. However, some of the stories were further clarified and requirements are now finalized and complete.
+
+- Software Design [15/20  + 6.25/6.25]
+  - The team has delivered 5 sequence diagrams all looking good and correct. Class diagram also seems correct and ok except that the types of relationships between entities are not shown. 
+
+- UI Design [0/0 (originally 25)]
+  - No changes in storyboard was necessary. As discussed with the instructor, marks for this section will be divided equally across other sections.
+
+- Code [15/15 + 6.25/6.25]
+  - The team had promised 6 stories but managed to finish 8 without any tests. Please keep in mind that tests are necessary. In this sprint we give you full marks for this section as a bonus for finishing 2 more stories. 
+
+- Project Management [20/20 + 6.25/6.25]
+  - The team has managed to follow their plan for this sprint and has delivered an enough detailed plan for their next sprint.
