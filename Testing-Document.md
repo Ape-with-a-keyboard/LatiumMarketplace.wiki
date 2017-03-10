@@ -1,7 +1,15 @@
 ### Use Case 1:
 As a Visitor, register to the site with a unique email and information to become a member
 
+![screen shot 2017-03-10 at 8 09 47 am](https://cloud.githubusercontent.com/assets/20830815/23800497/7830fc1a-0561-11e7-8d39-902f1fba96b9.png)
 
+![screen shot 2017-03-10 at 8 11 10 am](https://cloud.githubusercontent.com/assets/20830815/23800499/7b6222b0-0561-11e7-97ec-9e1dfb968d0b.png)
+
+![screen shot 2017-03-10 at 8 11 29 am](https://cloud.githubusercontent.com/assets/20830815/23800504/7e67de00-0561-11e7-9982-fd3e0e9807f7.png)
+
+![screen shot 2017-03-10 at 8 11 49 am](https://cloud.githubusercontent.com/assets/20830815/23800513/8338bd82-0561-11e7-90a1-eee843520844.png)
+
+![screen shot 2017-03-10 at 8 12 03 am](https://cloud.githubusercontent.com/assets/20830815/23800520/88005096-0561-11e7-9f67-2899e7eb2b1b.png)
 
 ### Use Case 2: 
 As a Visitor, register to the site with social media login to become a member
