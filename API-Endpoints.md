@@ -36,22 +36,94 @@
 
 * Return all messages
 
+    [  
+	  {  
+	    "id": "2f476175-6dd7-475a-da71-08d467d5ba1d",  
+	    "subject": "I want your tow truck.",  
+	    "sendDate": "2017-03-10T09:51:41.3986202",  
+	    "body": "Your tow truck is nice. Can I rent it for a few days?",  
+	    "messageThread": 07449ee4-9c9a-4bf4-8556-958d193fa3f5  
+	  },  
+	  {  
+	    "id": "751e2c2d-4e13-4b80-47fe-08d467d9af4c",  
+	    "subject": "February 12th",  
+	    "sendDate": "2017-03-10T10:20:01.2206377",  
+	    "body": "I'd like to rent for the day! $100 rate cap.",  
+	    "messageThread": 700edd1b-2c2e-46f4-b2f8-74fb72485a1a  
+	  }  
+    ]  
+  
 ### GET: api/MessagesAPI/<messageID>
 
 * Return message with specific messageID 
+
+    {  
+        "id": "2f476175-6dd7-475a-da71-08d467d5ba1d",  
+        "subject": "I want your tow truck.",  
+        "sendDate": "2017-03-10T09:51:41.3986202",  
+        "body": "Your tow truck is nice. Can I rent it for a few days?",  
+        "messageThread": 07449ee4-9c9a-4bf4-8556-958d193fa3f5  
+    }  
 
 ### GET: api/MessagesAPI/<threadID>
 
 * Return all message within specific threadID
 
+    [  
+      {  
+        "id": "2f476175-6dd7-475a-da71-08d467d5ba1d",  
+        "subject": "I want your tow truck.",  
+        "sendDate": "2017-03-10T09:51:41.3986202",  
+        "body": "Your tow truck is nice. Can I rent it for a few days?",  
+        "messageThread": 07449ee4-9c9a-4bf4-8556-958d193fa3f5  
+      },  
+      {  
+        "id": "5a2ae65c-b770-482b-a0dd-367367660512",  
+        "subject": "No it is not enough",  
+        "sendDate": "2017-03-10T09:55:48.0505209",  
+        "body": "No",  
+        "messageThread": 07449ee4-9c9a-4bf4-8556-958d193fa3f5  
+      },  
+      {  
+        "id": "995bd5e6-0ea6-461e-9362-39d90e96d8a8",  
+        "subject": "Ok",  
+        "sendDate": "2017-03-10T10:05:37.9101648",  
+        "body": "Come pick it up",  
+        "messageThread": 07449ee4-9c9a-4bf4-8556-958d193fa3f5  
+      },  
+      {  
+        "id": "76e44ff4-8a6c-444b-915b-418e8601da1e",  
+        "subject": "How much you wanna pay?",  
+        "sendDate": "2017-03-10T09:52:05.3190419",  
+        "body": "Ok how much?",  
+        "messageThread": 07449ee4-9c9a-4bf4-8556-958d193fa3f5  
+      },  
+      {  
+        "id": "700edd1b-2c2e-46f4-b2f8-74fb72485a1a",  
+        "subject": "I will pay whatever",  
+        "sendDate": "2017-03-10T09:58:44.3124744",  
+        "body": "Ok ",  
+        "messageThread": 07449ee4-9c9a-4bf4-8556-958d193fa3f5  
+      },  
+      {  
+        "id": "4386cd22-06c0-48fa-b5b9-cb71ebfcaa83",  
+        "subject": "Is that enough?",  
+        "sendDate": "2017-03-10T09:53:30.2530448",  
+        "body": "Well I got 10 bucks.",  
+        "messageThread": 07449ee4-9c9a-4bf4-8556-958d193fa3f5  
+      }  
+    ]  
+
 ### POST: api/MessagesAPI
 
 * Create a message
-
-### PUT: api/MessagesAPI/<messageID>
-
-* Not implemented
+Response:
+200: Ok if the message was successfully added.
+400: Bad Request, if there was an error, eg. invalid messageThreadId.
 
 ### DELETE: api/ApiWithActions/<messageID>
 
 * Delete message with specific messageID
+Response:
+200: Ok if the message was successfully added.
+400: Bad Request, if there was an error, eg. invalid messageThreadId.
