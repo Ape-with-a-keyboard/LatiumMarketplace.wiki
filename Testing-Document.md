@@ -1,5 +1,6 @@
-### Use Case 1:
+### Use Case 1 & 2:
 As a Visitor, register to the site with a unique email and information to become a member
+As a Member, login in with my email and password
 
 ![screen shot 2017-03-10 at 8 09 47 am](https://cloud.githubusercontent.com/assets/20830815/23800497/7830fc1a-0561-11e7-8d39-902f1fba96b9.png)
 
@@ -13,7 +14,7 @@ When you click the register button go check your email, and open up the email fr
 
 ![screen shot 2017-03-10 at 8 12 03 am](https://cloud.githubusercontent.com/assets/20830815/23800520/88005096-0561-11e7-9f67-2899e7eb2b1b.png)
 
-### Use Case 2: 
+### Use Case 3: 
 As a Visitor, register to the site with social media login to become a member
 
 ![screen shot 2017-03-10 at 7 45 57 am](https://cloud.githubusercontent.com/assets/20830815/23799978/60308f1a-055f-11e7-90a0-d9270811dc1e.png)
