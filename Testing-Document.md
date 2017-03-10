@@ -137,6 +137,7 @@ If you tried to log in, but did so incorrectly, you can click on forgot my passw
 
 ![screen shot 2017-03-10 at 8 53 11 am](https://cloud.githubusercontent.com/assets/20830815/23802249/93f03c9e-0567-11e7-80ae-df9fab7541a4.png)
 
+
 ## Marketplace
 ### As a Visitor/Member, search listing by keywords/term
 ![](https://github.com/mmcote/LatiumMarketplace/blob/master/docs/Screen%20Shot%202017-03-10%20at%209.23.32%20AM.png)  
@@ -157,6 +158,9 @@ You can click on the image or hover your mouse over it and it will show you the 
 
 ![screen shot 2017-03-10 at 9 44 28 am](https://cloud.githubusercontent.com/assets/20830815/23804328/563624ca-056e-11e7-9043-078b93962cbe.png)
 
+
+### What we did not test for Marketplace
+* Sort by Request, Asset, Most recent, as the process will be the same as the others sorts, just different outputs, only makes sense to display it if you know the expected output. 
 
 
 
