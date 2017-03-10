@@ -12,25 +12,20 @@ This manual explains the many ways in which to use the site in order to get the 
 Latium Market Place offers two search functions, the Quick and the Advanced search 
 
 ### Quick Search
-This is a 'Google' type search using keywords that will retrieve results containing one or more of the keywords you enter into the Search field. The result will be sorted by the date added. For example, a search using key words "Semi truck" frst will retrieve results containing all three words. 
+This is a 'Google' type search using keywords that will retrieve results containing one or more of the keywords you enter into the Search field. The result will be sorted by the date added. For example, a search using key words "Semi truck" first will retrieve results containing all three words. 
 
 You can change this option and organize your search results by "most recent".
 
 ### Advanced Search
 The Advanced Search allows you to narrow the focus of the search by including details such as 
 * Location (using keywords)
-* Max Price (drag and drop bar)
-* Min Price (drag and drop bar)
-
 
 ## Messaging
-This is 
-### Quick Message
+This is a Messaging system that is only available through an asset. It will be used for the sole purpose of inquires into a specific post. To send a message, you must be logged in.  
+### Quick Message 
+When you are viewing the details of a specific asset, there is a section available for you to send a message to the poster.  
 ### Message List
-
-Upon entrance to the website you are presented with a main page. There are standard tabs you can click on to view information about the company, how to contact the company.  At the top right corner you can login/register to the site if you wish. If you want to browse the site before committing to 
-
-
+Once an initial message has been sent, you can go to MyMessages on your profile page and continue sending messages back and forth from there. 
 
 # Administrator Manual
 
