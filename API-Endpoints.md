@@ -35,6 +35,7 @@
 ### GET: api/MessagesAPI
 
 * Return all messages
+* This will return all messages regardless of which thread they are from. This feature is only to be used by the admin if need be but currently not implemented in the design to keep user messages private.
 
     [  
 	  {  
@@ -56,6 +57,7 @@
 ### GET: api/MessagesAPI/<messageID>
 
 * Return message with specific messageID 
+* This api call is used to retreive a specific message in a thread. Although this is currently not used as a user is not able to edit/delete a message so a group view of messages is desired.
 
     {  
         "id": "2f476175-6dd7-475a-da71-08d467d5ba1d",  
@@ -68,7 +70,7 @@
 ### GET: api/MessagesAPI/<threadID>
 
 * Return all message within specific threadID
-
+* This API call returns all the messages associated with a thread. Or more intuitively the messages associated with the asset. As each thread is made off an asset.  
     [  
       {  
         "id": "2f476175-6dd7-475a-da71-08d467d5ba1d",  
@@ -117,6 +119,7 @@
 ### POST: api/MessagesAPI
 
 * Create a message
+* It should be noted that to insert a message using the API you must know the threadId.
 Response:
 200: Ok if the message was successfully added.
 400: Bad Request, if there was an error, eg. invalid messageThreadId.
@@ -125,5 +128,5 @@ Response:
 
 * Delete message with specific messageID
 Response:
-200: Ok if the message was successfully added.
+200: Ok if the message was successfully deleted.
 400: Bad Request, if there was an error, eg. invalid messageThreadId.
