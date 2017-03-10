@@ -28,4 +28,4 @@ As a Visitor, register to the site with social media login to become a member
 ![screen shot 2017-03-10 at 7 49 16 am](https://cloud.githubusercontent.com/assets/20830815/23799995/6aa92c2c-055f-11e7-9dff-7f06b2c96502.png)
 
 
-### Use Case 3
+### Use Case 4
