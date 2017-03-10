@@ -32,10 +32,16 @@ Once an initial message has been sent, you can go to MyMessages on your profile 
 The website is split into a MVC model, below will show all corresponding model and their usage.
 
 AccountViewModel - User registration, login, log out, reset password, user confirmation 
+
 AssetViewModel - Asset related developments
+
 Context – Context for Asset and manage for testings
+
 IRepository – Interface for asset model logic development
+
 ManageViewModels – Profile related developments
+
 MessageViewModels – Message related model logic
+
 Repository – Implemented model logic based off IRepository
 
