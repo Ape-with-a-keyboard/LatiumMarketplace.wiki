@@ -149,6 +149,14 @@ You will see all valid search results in the top right table.
 
 ### As a Visitor/Member, sort by location
 
+![screen shot 2017-03-10 at 9 42 36 am](https://cloud.githubusercontent.com/assets/20830815/23804321/5117bbfc-056e-11e7-8cb4-acc05b2cafec.png)
+
+You can click on the image or hover your mouse over it and it will show you the details 
+
+![screen shot 2017-03-10 at 9 43 53 am](https://cloud.githubusercontent.com/assets/20830815/23804325/540519b8-056e-11e7-8ed7-417251d1d629.png)
+
+![screen shot 2017-03-10 at 9 44 28 am](https://cloud.githubusercontent.com/assets/20830815/23804328/563624ca-056e-11e7-9043-078b93962cbe.png)
+
 
 
 
