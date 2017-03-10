@@ -75,9 +75,10 @@ Below is the code for testing the messagesAPI, post procedure, or more intuitive
 
 # Automated Testing 
 
-### Use Case 1 & 2:
-As a Visitor, register to the site with a unique email and information to become a member
-As a Member, login in with my email and password
+## Login/Logout/Registration 
+
+### As a Visitor, register to the site with a unique email and information to become a member
+### As a Member, login in with my email and password
 
 ![screen shot 2017-03-10 at 8 09 47 am](https://cloud.githubusercontent.com/assets/20830815/23800497/7830fc1a-0561-11e7-8d39-902f1fba96b9.png)
 
@@ -91,8 +92,7 @@ When you click the register button go check your email, and open up the email fr
 
 ![screen shot 2017-03-10 at 8 12 03 am](https://cloud.githubusercontent.com/assets/20830815/23800520/88005096-0561-11e7-9f67-2899e7eb2b1b.png)
 
-### Use Case 3: 
-As a Visitor, register to the site with social media login to become a member
+### As a Visitor, register to the site with social media login to become a member
 
 ![screen shot 2017-03-10 at 7 45 57 am](https://cloud.githubusercontent.com/assets/20830815/23799978/60308f1a-055f-11e7-90a0-d9270811dc1e.png)
 
@@ -104,15 +104,14 @@ As a Visitor, register to the site with social media login to become a member
 
 ![screen shot 2017-03-10 at 7 49 16 am](https://cloud.githubusercontent.com/assets/20830815/23799995/6aa92c2c-055f-11e7-9dff-7f06b2c96502.png)
 
-### Use Case 4
-As a Member, logout
+### As a Member, logout
 
 ![screen shot 2017-03-10 at 8 24 49 am](https://cloud.githubusercontent.com/assets/20830815/23800972/3017e9f0-0563-11e7-9e08-6c723772a3e6.png)
 
 ![screen shot 2017-03-10 at 8 25 14 am](https://cloud.githubusercontent.com/assets/20830815/23800976/350fd03a-0563-11e7-8ce1-a944060ee2d9.png)
 
-### Use Case 5
-As a Member, reinitialize my password
+## Profile
+### As a Member, reinitialize my password
 
 If you tried to log in, but did so incorrectly, you can click on forgot my password
 ![screen shot 2017-03-10 at 8 32 25 am](https://cloud.githubusercontent.com/assets/20830815/23801482/27e4dd86-0565-11e7-8fcf-8286c43eb60d.png)
@@ -128,8 +127,7 @@ If you tried to log in, but did so incorrectly, you can click on forgot my passw
 ![screen shot 2017-03-10 at 8 35 03 am](https://cloud.githubusercontent.com/assets/20830815/23801504/38c848d6-0565-11e7-90e5-f190300bcde2.png)
 
 
-### Use Case 6
-As a Member, edit my profile information
+### As a Member, edit my profile information
 
 ![screen shot 2017-03-10 at 8 52 15 am](https://cloud.githubusercontent.com/assets/20830815/23802234/8bb5ca4e-0567-11e7-8fc7-74c58dfea243.png)
 
@@ -139,10 +137,18 @@ As a Member, edit my profile information
 
 ![screen shot 2017-03-10 at 8 53 11 am](https://cloud.githubusercontent.com/assets/20830815/23802249/93f03c9e-0567-11e7-80ae-df9fab7541a4.png)
 
-### Search By Keyword
+## Marketplace
+### As a Visitor/Member, search listing by keywords/term
 ![](https://github.com/mmcote/LatiumMarketplace/blob/master/docs/Screen%20Shot%202017-03-10%20at%209.23.32%20AM.png)  
 Enter the keyword you wish to search by.
 ![](https://github.com/mmcote/LatiumMarketplace/blob/master/docs/Screen%20Shot%202017-03-10%20at%209.24.24%20AM.png)  
 Press enter or the magnifying glass to submit request.
 ![](https://github.com/mmcote/LatiumMarketplace/blob/master/docs/Screen%20Shot%202017-03-10%20at%209.25.37%20AM.png)  
 You will see all valid search results in the top right table.
+
+
+### As a Visitor/Member, sort by location
+
+
+
+
