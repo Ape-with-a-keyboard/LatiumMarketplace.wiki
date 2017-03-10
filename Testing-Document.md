@@ -138,3 +138,11 @@ As a Member, edit my profile information
 ![screen shot 2017-03-10 at 8 53 00 am](https://cloud.githubusercontent.com/assets/20830815/23802245/91516fda-0567-11e7-940b-64af0e487dd8.png)
 
 ![screen shot 2017-03-10 at 8 53 11 am](https://cloud.githubusercontent.com/assets/20830815/23802249/93f03c9e-0567-11e7-80ae-df9fab7541a4.png)
+
+### Search By Keyword
+![](https://github.com/mmcote/LatiumMarketplace/blob/master/docs/Screen%20Shot%202017-03-10%20at%209.23.32%20AM.png)  
+Enter the keyword you wish to search by.
+![](https://github.com/mmcote/LatiumMarketplace/blob/master/docs/Screen%20Shot%202017-03-10%20at%209.24.24%20AM.png)  
+Press enter or the magnifying glass to submit request.
+![](https://github.com/mmcote/LatiumMarketplace/blob/master/docs/Screen%20Shot%202017-03-10%20at%209.25.37%20AM.png)  
+You will see all valid search results in the top right table.
