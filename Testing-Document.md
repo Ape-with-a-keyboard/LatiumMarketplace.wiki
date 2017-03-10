@@ -3,6 +3,8 @@ As a Visitor, register to the site with a unique email and information to become
 
 ![screen shot 2017-03-10 at 8 09 47 am](https://cloud.githubusercontent.com/assets/20830815/23800497/7830fc1a-0561-11e7-8d39-902f1fba96b9.png)
 
+When you click the register button go check your email, and open up the email from Latium
+
 ![screen shot 2017-03-10 at 8 11 10 am](https://cloud.githubusercontent.com/assets/20830815/23800499/7b6222b0-0561-11e7-97ec-9e1dfb968d0b.png)
 
 ![screen shot 2017-03-10 at 8 11 29 am](https://cloud.githubusercontent.com/assets/20830815/23800504/7e67de00-0561-11e7-9982-fd3e0e9807f7.png)
