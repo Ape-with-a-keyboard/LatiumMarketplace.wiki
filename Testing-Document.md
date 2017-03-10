@@ -73,6 +73,8 @@ Below is the code for testing the messagesAPI, post procedure, or more intuitive
         }
     }
 
+# Automated Testing 
+
 ### Use Case 1 & 2:
 As a Visitor, register to the site with a unique email and information to become a member
 As a Member, login in with my email and password
@@ -128,3 +130,11 @@ If you tried to log in, but did so incorrectly, you can click on forgot my passw
 
 ### Use Case 6
 As a Member, edit my profile information
+
+![screen shot 2017-03-10 at 8 52 15 am](https://cloud.githubusercontent.com/assets/20830815/23802234/8bb5ca4e-0567-11e7-8fc7-74c58dfea243.png)
+
+![screen shot 2017-03-10 at 8 52 29 am](https://cloud.githubusercontent.com/assets/20830815/23802239/8e76ddea-0567-11e7-93f1-b3982507ac1c.png)
+
+![screen shot 2017-03-10 at 8 53 00 am](https://cloud.githubusercontent.com/assets/20830815/23802245/91516fda-0567-11e7-940b-64af0e487dd8.png)
+
+![screen shot 2017-03-10 at 8 53 11 am](https://cloud.githubusercontent.com/assets/20830815/23802249/93f03c9e-0567-11e7-80ae-df9fab7541a4.png)
