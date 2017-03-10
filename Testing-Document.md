@@ -102,5 +102,29 @@ As a Visitor, register to the site with social media login to become a member
 
 ![screen shot 2017-03-10 at 7 49 16 am](https://cloud.githubusercontent.com/assets/20830815/23799995/6aa92c2c-055f-11e7-9dff-7f06b2c96502.png)
 
-
 ### Use Case 4
+As a Member, logout
+
+![screen shot 2017-03-10 at 8 24 49 am](https://cloud.githubusercontent.com/assets/20830815/23800972/3017e9f0-0563-11e7-9e08-6c723772a3e6.png)
+
+![screen shot 2017-03-10 at 8 25 14 am](https://cloud.githubusercontent.com/assets/20830815/23800976/350fd03a-0563-11e7-8ce1-a944060ee2d9.png)
+
+### Use Case 5
+As a Member, reinitialize my password
+
+If you tried to log in, but did so incorrectly, you can click on forgot my password
+![screen shot 2017-03-10 at 8 32 25 am](https://cloud.githubusercontent.com/assets/20830815/23801482/27e4dd86-0565-11e7-8fcf-8286c43eb60d.png)
+
+![screen shot 2017-03-10 at 8 33 21 am](https://cloud.githubusercontent.com/assets/20830815/23801488/2b28291c-0565-11e7-8e11-bbbeb259e8a1.png)
+
+![screen shot 2017-03-10 at 8 33 37 am](https://cloud.githubusercontent.com/assets/20830815/23801496/31ad1db0-0565-11e7-8f4d-14b3d98c5a50.png)
+
+![screen shot 2017-03-10 at 8 34 19 am](https://cloud.githubusercontent.com/assets/20830815/23801497/33839cd6-0565-11e7-98fe-b6908fbd859b.png)
+
+![screen shot 2017-03-10 at 8 34 50 am](https://cloud.githubusercontent.com/assets/20830815/23801501/36a2851c-0565-11e7-8db5-2dbec1a50ff7.png)
+
+![screen shot 2017-03-10 at 8 35 03 am](https://cloud.githubusercontent.com/assets/20830815/23801504/38c848d6-0565-11e7-90e5-f190300bcde2.png)
+
+
+### Use Case 6
+As a Member, edit my profile information
