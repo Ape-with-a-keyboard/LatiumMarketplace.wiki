@@ -29,3 +29,20 @@ The provided project management plan is incomplete. What we expect for project m
 
 - Project Management [20/20 + 6.25/6.25]
   - The team has managed to follow their plan for this sprint and has delivered an enough detailed plan for their next sprint.
+
+### Sprint 3 [90/100]
+
+- Code [65/65]
+  - The team has completed and delivered all stories promised for sprint 3.
+
+  - Stories:
+    - Register google, Login google, View profile, Edit profile, Add request, Edit description for request, Delete request, View request, Add asset, Define attributes assets, Edit description for assets, View my listing, Respond to an asset with a message, Sorting my listings based  on assets, By request, By Most recent, By location, By keyword
+
+- Tests [15/15]
+  - The team has delivered a complete set of unit and api tests which all pass.
+
+- Doc [0/10]
+  - Language documentation is delivered.
+
+- Project Management [10/10]
+  - The team has managed to follow their plan for this sprint and has delivered an enough detailed plan for their next sprint.
