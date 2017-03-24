@@ -130,3 +130,44 @@ Response:
 Response:
 200: Ok if the message was successfully deleted.
 400: Bad Request, if there was an error, eg. invalid messageThreadId.
+
+## Bids API :
+
+### GET: api/BidsAPI/<assetID>
+
+* Return all bid within specific foreign key - assetID
+* This API call returns all the bids associated with an asset. 
+
+
+### GETAll : api/BidsAPI
+
+* Return all bids in the system
+
+### GETMine: api/BidsAPI/<id>
+
+* Return all bids for a specific userid
+* This API call returns all the bids associated with the current user
+
+### GETOTHERS : api/BidsAPI/<id>
+
+* Return all bids for the current users assets
+* This API call returns all the bids associated with all the assets of the current user
+
+### POST: api/BidsAPI
+
+* Create a bid
+* It should be noted that to insert a bid using the API you must know the assetId.
+Response:
+200: Ok if the bid was successfully added.
+400: Bad Request, if there was an error, eg. invalid assetID.
+
+### DELETE: api/BidsAPI/<bidId>
+
+* Delete message with specific bidId
+Response:
+200: Ok if the bid was successfully deleted.
+400: Bad Request, if there was an error, eg. invalid bidId.
+
+
+
+
