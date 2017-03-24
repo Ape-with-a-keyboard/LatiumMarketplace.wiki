@@ -40,7 +40,13 @@ An alternative to renting out your asset would be to sell it. We give you this o
 
 # Administrator Manual
 
-The website is split into a MVC model. We are using the Entity Core framework. Below will show all corresponding model and their usage.
+The website is split into a MVC model. We are using the Entity Core framework. You need not download any software in order to run and maintain this site. Documentation can be found in the Docs/LanguageDocs Folder, that is written in a HTML extension. 
+
+## Administrator Account
+The administrator account will be there to control the flow of the system and allow you to send out mass messages/emails to your clients. It will also enable you to control who is allowed access to the site, you can band certain users that do not comply with your protocol. 
+
+## Models
+Below will show all corresponding model and their usage.
 
 AccountViewModel - User registration, login, log out, reset password, user confirmation 
 
@@ -62,6 +68,7 @@ TransactionViewModel - Transaction related model development
 
 Notifications - Notification model development
 
-Each of the above models have a corresponding controller, controllerAPI and Views of the same name. The Controllers handle the logic of the system, while the respective APIcontrollers return objects to the controller to perform certain types of objects. This is done so as to have a RESTful API and website. Should you wish to make any changes, the names of the files are quite indicative what you can expect to find. 
+## Controllers 
+Each of the above models have a corresponding controller, controllerAPI and Views of the same name. The Controllers handle the logic of the system, while the respective APIcontrollers return objects to the controller to perform certain types of objects. This is done so as to have a RESTful API and website. Should you wish to make any changes, the names of the files are quite indicative what you can expect to find. Helpful hints, the searching and sorting is done in the asset controller.
 
 
