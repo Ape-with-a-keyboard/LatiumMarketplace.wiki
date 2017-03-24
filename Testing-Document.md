@@ -23,6 +23,9 @@ Below is the code for testing the messagesAPI, post procedure, or more intuitive
 * See an Asset I added
 * See a Request that I added
 * Delete Asset  
+* Add Bid
+* Delete Bid
+
 
 ## Example of a XUnit Test  
     
