@@ -46,3 +46,9 @@ The provided project management plan is incomplete. What we expect for project m
 
 - Project Management [10/10]
   - The team has managed to follow their plan for this sprint and has delivered an enough detailed plan for their next sprint.
+
+### Sprint 4 [100/100]
+Code [55/55]
+Doc [10/10]
+Testing [25/25]
+Project Management [10/10]
